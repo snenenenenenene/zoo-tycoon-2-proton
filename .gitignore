@@ -1,0 +1,14 @@
+# Keep game and installer files out of the public repository.
+/Game Files/
+/game/
+/prefix/
+*.exe
+*.dll
+*.iso
+*.z2f
+*.msi
+*.cab
+*.zip
+*.7z
+*.log
+.DS_Store
